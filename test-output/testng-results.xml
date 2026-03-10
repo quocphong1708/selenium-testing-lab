@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-10T14:50:40 ICT" name="Default suite" finished-at="2026-03-10T14:50:40 ICT" duration-ms="124">
+    <groups>
+    </groups>
+    <test started-at="2026-03-10T14:50:40 ICT" name="Default test" finished-at="2026-03-10T14:50:40 ICT" duration-ms="124">
+      <class name="dtm.TinhTienNuocTest">
+        <test-method signature="testDanCuBac1()[pri:0, instance:dtm.TinhTienNuocTest@4562e04d]" started-at="2026-03-10T14:50:40 ICT" name="testDanCuBac1" finished-at="2026-03-10T14:50:40 ICT" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDanCuBac1 -->
+        <test-method signature="testDanCuBac2()[pri:0, instance:dtm.TinhTienNuocTest@4562e04d]" started-at="2026-03-10T14:50:40 ICT" name="testDanCuBac2" finished-at="2026-03-10T14:50:40 ICT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDanCuBac2 -->
+        <test-method signature="testDanCuBac3()[pri:0, instance:dtm.TinhTienNuocTest@4562e04d]" started-at="2026-03-10T14:50:40 ICT" name="testDanCuBac3" finished-at="2026-03-10T14:50:40 ICT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDanCuBac3 -->
+        <test-method signature="testHoNgheo()[pri:0, instance:dtm.TinhTienNuocTest@4562e04d]" started-at="2026-03-10T14:50:40 ICT" name="testHoNgheo" finished-at="2026-03-10T14:50:40 ICT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHoNgheo -->
+        <test-method signature="testKinhDoanh()[pri:0, instance:dtm.TinhTienNuocTest@4562e04d]" started-at="2026-03-10T14:50:40 ICT" name="testKinhDoanh" finished-at="2026-03-10T14:50:40 ICT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testKinhDoanh -->
+        <test-method signature="testSoM3Bang0()[pri:0, instance:dtm.TinhTienNuocTest@4562e04d]" started-at="2026-03-10T14:50:40 ICT" name="testSoM3Bang0" finished-at="2026-03-10T14:50:40 ICT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSoM3Bang0 -->
+      </class> <!-- dtm.TinhTienNuocTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
